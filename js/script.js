@@ -7,8 +7,8 @@ document.addEventListener("DOMContentLoaded", () => {
   let index = 0;
 
   function showSlide(i) {
-    slides.forEach(s => s.classList.remove("active"));
-    dots.forEach(d => d.classList.remove("active"));
+    slides.forEach((s) => s.classList.remove("active"));
+    dots.forEach((d) => d.classList.remove("active"));
     slides[i].classList.add("active");
     dots[i].classList.add("active");
   }
@@ -58,7 +58,10 @@ document.addEventListener("DOMContentLoaded", () => {
 const scrollBtn = document.getElementById("scrollTopBtn");
 
 window.onscroll = function () {
-  if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+  if (
+    document.body.scrollTop > 300 ||
+    document.documentElement.scrollTop > 300
+  ) {
     scrollBtn.style.display = "block";
   } else {
     scrollBtn.style.display = "none";
@@ -68,15 +71,15 @@ window.onscroll = function () {
 scrollBtn.onclick = function () {
   window.scrollTo({
     top: 0,
-    behavior: "smooth"
+    behavior: "smooth",
   });
 };
 
-const dropdowns = document.querySelectorAll('.dropdown');
-dropdowns.forEach(d => {
-  d.addEventListener('click', e => {
+const dropdowns = document.querySelectorAll(".dropdown");
+dropdowns.forEach((d) => {
+  d.addEventListener("click", (e) => {
     e.stopPropagation();
-    d.classList.toggle('open');
+    d.classList.toggle("open");
   });
 });
 
@@ -149,7 +152,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   btnReset?.addEventListener("click", () => {
     html.removeAttribute("data-zoom");
-    html.classList.remove("acc-cursor","acc-invert","acc-contrast","acc-bright","acc-gray");
+    html.classList.remove(
+      "acc-cursor",
+      "acc-invert",
+      "acc-contrast",
+      "acc-bright",
+      "acc-gray"
+    );
     zoomIndex = zoomLevels.indexOf(100);
   });
 });
