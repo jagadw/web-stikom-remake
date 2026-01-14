@@ -86,7 +86,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const modal = document.getElementById("accessibilityModal");
   const backdrop = document.querySelector(".backdrop");
 
-  // Tombol
   const btnZoomIn = document.getElementById("zoomIn");
   const btnZoomOut = document.getElementById("zoomOut");
   const btnCursor = document.getElementById("cursorBig");
@@ -96,7 +95,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const btnGray = document.getElementById("grayscale");
   const btnReset = document.getElementById("reset");
 
-  // State zoom (root font-size via data-zoom)
   const html = document.documentElement;
   let zoomLevels = [80, 90, 100, 110, 120];
   let zoomIndex = zoomLevels.indexOf(100);
@@ -105,19 +103,16 @@ document.addEventListener("DOMContentLoaded", () => {
     modal.classList.add("show");
     backdrop.classList.add("show", "modal-backdrop");
     modal.setAttribute("aria-hidden", "false");
-    // Fokus pertama tombol
     btnZoomIn.focus();
   }
   function closeModal() {
     modal.classList.remove("show");
     backdrop.classList.remove("modal-backdrop");
-    // Jika backdrop dipakai juga untuk nav, tetap toggle show sesuai nav
     backdrop.classList.remove("show");
     modal.setAttribute("aria-hidden", "true");
     openBtn.focus();
   }
 
-  // Open/Close
   openBtn?.addEventListener("click", openModal);
   closeBtn?.addEventListener("click", closeModal);
   backdrop?.addEventListener("click", () => {
@@ -127,7 +122,6 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "Escape" && modal.classList.contains("show")) closeModal();
   });
 
-  // Actions
   btnZoomIn?.addEventListener("click", () => {
     if (zoomIndex < zoomLevels.length - 1) zoomIndex++;
     html.setAttribute("data-zoom", String(zoomLevels[zoomIndex]));
