@@ -23,9 +23,24 @@ body {
     align-items: center;
 }
 
-.top-icons span {
-    margin-right: 10px;
-    cursor: pointer;
+.sosmed-list {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.sosmed-icon {
+    font-size: 24px;
+    color: #fff;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.sosmed-icon:hover {
+    color: #36b44a;
+    transform: scale(1.2);
 }
 
 .header-right {

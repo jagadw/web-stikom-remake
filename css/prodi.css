@@ -1,6 +1,6 @@
 :root {
-  --accent-green: #36b44a; /* warna hijau konsisten */
-  --accent-dark: #0d2b5a; /* biru tua untuk judul utama */
+  --accent-green: #36b44a;
+  --accent-dark: #0d2b5a;
 }
 
 .prodi {
@@ -54,7 +54,7 @@
 .prodi-image img {
   width: 100%;
   border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
   object-fit: cover;
 }
 
