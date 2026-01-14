@@ -1,3 +1,5 @@
+<!-- I Putu Gede Jagadhita Wicaksana (240040158) -->
+
 <!DOCTYPE html>
 <html lang="id">
 
@@ -13,28 +15,96 @@
 
     <header class="top-header">
         <div class="top-icons">
-            <span><i class="fa-brands fa-youtube"></i></span>
-            <span><i class="fa-brands fa-facebook"></i></span>
-            <span><i class="fa-brands fa-instagram"></i></span>
-            <span><i class="fa-brands fa-twitter"></i></span>
-            <span><i class="fa-brands fa-linkedin"></i></span>
+            <button class="btn-accessibility" id="openAccessibility" aria-haspopup="dialog"
+                aria-controls="accessibilityModal">
+                <i class="fa-solid fa-universal-access"></i> Aksesibilitas
+            </button>
         </div>
-        <a href="#" class="btn-register">Daftar Sekarang</a>
+        <div class="header-right">
+            <div class="lang-switch">
+                <a href="#" class="active">ID</a> | <a href="#">EN</a>
+            </div>
+            <a href="#" class="btn-register">Daftar Sekarang</a>
+        </div>
     </header>
 
     <nav class="navbar">
         <img src="assets/logo.jpg" alt="logo" class="logo">
+
+        <div class="search">
+            <input type="text" placeholder="Cari...">
+            <i class="fa fa-search"></i>
+        </div>
+
         <div class="hamburger">&#9776;</div>
+
         <ul class="nav-links">
-            <li><a class="active" href="#">Beranda</a></li>
-            <li><a href="#">Profile</a></li>
-            <li><a href="#">Keunggulan</a></li>
-            <li><a href="#">Akademik</a></li>
-            <li><a href="#">Kemahasiswaan</a></li>
-            <li><a href="#">Kerjasama Internasional</a></li>
+            <div class="search mobile-search">
+                <input type="text" placeholder="Cari...">
+                <i class="fa fa-search"></i>
+            </div>
+
+            <li><a class="active" href="index.html">Beranda</a></li>
+
+            <li class="dropdown">
+                <a href="#">Profile</a>
+                <ul class="submenu">
+                    <li><a href="about.html">Tentang</a></li>
+                    <li><a href="visimisi.html">Visi & Misi</a></li>
+                    <li><a href="history.html">Sejarah</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="#">Keunggulan</a>
+                <ul class="submenu">
+                    <li><a href="prestasi.html">Prestasi</a></li>
+                    <li><a href="fasilitas.html">Fasilitas</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="#">Akademik</a>
+                <ul class="submenu">
+                    <li><a href="https://ti.stikom-bali.ac.id/">Prodi TI</a></li>
+                    <li><a href="https://si.stikom-bali.ac.id/">Prodi SI</a></li>
+                    <li><a href="https://sk.stikom-bali.ac.id/">Prodi SK</a></li>
+                    <li><a href="https://bd.stikom-bali.ac.id/">Prodi BD</a></li>
+                    <li><a href="https://sion.stikom-bali.ac.id/download/akademik/kalender/KALENDER_AKADEMIK_2526.pdf">Kalender Akademik</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <a href="#">Kerjasama Internasional</a>
+                <ul class="submenu">
+                    <li><a href="ddi.html">Dual Degree International</a></li>
+                    <li><a href="vru.html">The Cross Cultural Program At Valaya Alongkorn Rajabhat University VRU</a></li>
+                </ul>
+            </li>
+            <li><a href="kontak.html">Kontak</a></li>
         </ul>
-        <span class="search"><i class="fa-solid fa-magnifying-glass"></i></span>
     </nav>
+    <div class="backdrop"></div>
+
+    <div class="modal" id="accessibilityModal" role="dialog" aria-modal="true" aria-labelledby="accessibilityTitle"
+        aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="accessibilityTitle"><i class="fa-solid fa-universal-access"></i> Pengaturan Aksesibilitas</h3>
+                <button class="modal-close" id="closeAccessibility" aria-label="Tutup">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="modal-grid">
+                <button class="acc-btn" id="contrast"><i class="fa-solid fa-circle-half-stroke"></i> Kontras</button>
+                <button class="acc-btn" id="brightness"><i class="fa-solid fa-sun"></i> Kecerahan</button>
+                <button class="acc-btn" id="grayscale"><i class="fa-solid fa-droplet"></i> Grayscale</button>
+                <button class="acc-btn acc-secondary" id="reset"><i class="fa-solid fa-rotate-left"></i>
+                    Kembali</button>
+            </div>
+        </div>
+    </div>
 
     <section class="carousel">
         <button class="nav-btn prev">❮</button>
@@ -51,189 +121,181 @@
         <button class="nav-btn next">❯</button>
     </section>
 
-    <section class="cta-section">
-        <div class="cta-container">
-            <img src="assets/STIKOMAN.png" class="cta-img" alt="maskot">
-            <div class="cta-text">
-                <h2>Ayo Daftar Sekarang</h2>
-                <p><strong>Pendaftaran Mahasiswa Baru T.A. 2026/2027 dimulai tanggal 28 Oktober 2025.</strong></p>
-                <p>Kuliah di Kampus ICT Terbaik di Bali Nusra yang semua Program Studinya sudah Terakreditasi B-BAN PT
-                </p>
-                <div class="cta-buttons">
-                    <a href="#" class="btn-primary">Daftar Sekarang</a>
-                    <a href="#" class="btn-secondary">Info Pendaftaran</a>
+    <section class="highlight-prodi">
+        <h2><i class="fa-solid fa-graduation-cap"></i> Program Studi Unggulan</h2>
+        <div class="flip-grid">
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Teknologi Informasi</h3>
+                    </div>
+                    <div class="flip-back text-justify">
+                        <p>Membentuk individu yang memiliki kemampuan di bidang ilmu teknologi informasi dan komputer
+                            untuk perencanaan, penerapan, dan pengelolaan perangkat lunak dan perangkat keras serta
+                            manajemen keamanan TI dan Tata kelola Teknologi Informasi (IT Governance) untuk kebutuhan
+                            dunia bisnis dan industri.</p>
+                            <a href="ti.html" class="btn-maps">Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <i class="fa-solid fa-network-wired"></i>
+                        <h3>Sistem Informasi</h3>
+                    </div>
+                    <div class="flip-back text-justify">
+                        <p>Membentuk Individu yang memiliki keahlian di bidang komputer yang mampu menganalisis,
+                            merancang, membangun serta mengoperasikan sistem yang berfokus langsung terhadap kebutuhan
+                            bisnis, manajemen serta kontennya.</p>
+                            <a href="si.html" class="btn-maps">Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <i class="fa-solid fa-computer"></i>
+                        <h3>Sistem Komputer</h3>
+                    </div>
+                    <div class="flip-back text-justify">
+                        <p>Membentuk Individu yang memiliki keahlian di bidang komputer yang mampu merancang, membangun
+                            serta mengoperasikan komputer serta hardware yang berfokus langsung terhadap kebutuhan
+                            teknis khusus yang diataranya Networking & Cyber Security dan Robotics & Embedded System.
+                        </p>
+                        <a href="sk.html" class="btn-maps">Detail</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="highlight-prodi">
+        <div class="flip-grid">
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h3>Bisnis Digital</h3>
+                    </div>
+                    <div class="flip-back text-justify">
+                        <p>Menjadikan peserta didik memahami dan mampu mengimplementasikan pengelolaan bisnis berbasis
+                            digital dengan mengadopsi trend perkembangan terkini di sektor industri e commerce global.
+                        </p>
+                        <a href="bd.html" class="btn-maps">Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <i class="fa-solid fa-network-wired"></i>
+                        <h3>International Dual Degree</h3>
+                    </div>
+                    <div class="flip-back text-justify">
+                        <p>Membentuk individu yang kompeten dalam Teknologi Informasi berstandard dunia dengan pengakuan
+                            dari HELP University</p>
+                            <a href="ddi.html" class="btn-maps">Detail</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-inner">
+                    <div class="flip-front">
+                        <i class="fa-solid fa-computer"></i>
+                        <h3>Manajemen Informatika</h3>
+                    </div>
+                    <div class="flip-back text-justify">
+                        <p>Membentuk Individu yang memiliki keahlian di bidang komputer yang mampu mengelola,
+                            mengoperasikan serta mengimplementasikan teknologi terhadap kebutuhan perusahaan.</p>
+                            <a href="mi.html" class="btn-maps">Detail</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="prodi-section">
-        <div class="prodi-container">
-
-            <div class="prodi-card">
-                <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2021/01/silogo2.png"
-                    alt="Sistem Informasi">
-                <h3>Sistem Informasi</h3>
-                <p>Membentuk individu yang memiliki keahlian di bidang komputer yang mampu menganalisis,
-                    merancang, membangun serta mengoperasikan sistem yang berfokus langsung terhadap kebutuhan bisnis,
-                    manajemen serta kontennya.</p>
-                <a href="#">Learn More</a>
+    <section class="cabang-kampus">
+        <h2><i class="fa-solid fa-location-dot"></i> Kampus Kami</h2>
+        <div class="kampus-grid">
+            <div class="kampus-card">
+                <img src="./assets/stikom-depan.jpg" alt="Kampus Renon">
+                <h3>Renon</h3>
+                <p>Pusat utama akademik dan administrasi, terletak di jantung kota Denpasar.</p>
+                <a href="https://www.google.com/maps?q=ITB+STIKOM+Bali+Renon" target="_blank" class="btn-maps">
+                    Buka di Google Maps
+                </a>
             </div>
-
-            <div class="prodi-card">
-                <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2021/01/sklogo2.png"
-                    alt="Sistem Komputer">
-                <h3>Sistem Komputer</h3>
-                <p>Membentuk individu yang memiliki keahlian dalam membangun serta mengoperasikan komputer dan hardware
-                    berfokus pada kebutuhan teknis seperti Networking & Cyber Security dan Robotics & Embedded System.
-                </p>
-                <a href="#">Learn More</a>
+            <div class="kampus-card">
+                <img src="https://imgs.search.brave.com/stbPVErUfqXW2jgwTOoXKd-ygnHPR9i5xi45sysCtLk/rs:fit:860:0:0:0/g:ce/aHR0cDovL2xpYnJh/cnkuc3Rpa29tLWJh/bGkuYWMuaWQvdGVt/cGxhdGUvc3Rpa29t/L2ltZy8zLmpwZw" alt="Kampus Jimbaran">
+                <h3>Jimbaran</h3>
+                <p>Berada di kawasan pendidikan Udayana, cocok untuk kolaborasi riset.</p>
+                <a href="https://www.google.com/maps?q=ITB+STIKOM+Bali+Jimbaran" target="_blank" class="btn-maps">
+                    Buka di Google Maps
+                </a>
             </div>
-
-            <div class="prodi-card">
-                <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2021/01/ti-logo2.png"
-                    alt="Teknologi Informasi">
-                <h3>Teknologi Informasi</h3>
-                <p>Membentuk individu dengan kemampuan perencanaan, penerapan dan pengelolaan perangkat teknologi serta
-                    keamanan TI untuk kebutuhan dunia bisnis dan industri.</p>
-                <a href="#">Learn More</a>
+            <div class="kampus-card">
+                <img src="./assets/stikom-depan.jpg" alt="Kampus Abiansemal">
+                <h3>Abiansemal</h3>
+                <p>Lingkungan tenang dan hijau, ideal untuk pembelajaran yang fokus.</p>
+                <a href="https://www.google.com/maps?q=ITB+STIKOM+Bali+Abiansemal" target="_blank" class="btn-maps">
+                    Buka di Google Maps
+                </a>
             </div>
-
-            <div class="prodi-card">
-                <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2021/01/silogo2.png"
-                    alt="Sistem Informasi">
-                <h3>Sistem Informasi</h3>
-                <p>Membentuk individu yang memiliki keahlian di bidang komputer yang mampu menganalisis,
-                    merancang, membangun serta mengoperasikan sistem yang berfokus langsung terhadap kebutuhan bisnis,
-                    manajemen serta kontennya.</p>
-                <a href="#">Learn More</a>
-            </div>
-
-            <div class="prodi-card">
-                <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2021/01/sklogo2.png"
-                    alt="Sistem Komputer">
-                <h3>Sistem Komputer</h3>
-                <p>Membentuk individu yang memiliki keahlian dalam membangun serta mengoperasikan komputer dan hardware
-                    berfokus pada kebutuhan teknis seperti Networking & Cyber Security dan Robotics & Embedded System.
-                </p>
-                <a href="#">Learn More</a>
-            </div>
-
-            <div class="prodi-card">
-                <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2021/01/ti-logo2.png"
-                    alt="Teknologi Informasi">
-                <h3>Teknologi Informasi</h3>
-                <p>Membentuk individu dengan kemampuan perencanaan, penerapan dan pengelolaan perangkat teknologi serta
-                    keamanan TI untuk kebutuhan dunia bisnis dan industri.</p>
-                <a href="#">Learn More</a>
-            </div>
-
         </div>
     </section>
 
-    <section class="about-section">
-        <div class="about-overlay"></div>
-        <div class="about-content">
-            <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2020/07/headernew.png" class="about-logo"
-                alt="logo">
-            <h2>Institut Teknologi dan Bisnis STIKOM Bali</h2>
-            <p>
-                Berawal dari bertemunya para pemerhati, pecinta dan praktisi pendidikan yakni Prof. Dr. Made Bandem,
-                MA.,
-                (saat itu Rektor ISI Jogjakarta), Dr. Dadang Hermawan (praktisi pendidikan), Drs. Ida Bagus
-                Dharmadiaska,
-                M.Si., Ak. (Dosen) dan Drs. Satria Dharma (praktisi pendidikan) pada tahun 2.000 yang begitu menaruh
-                perhatian
-                atas pesat dan dinamisnya perkembangan teknologi informasi dan komunikasi (TIK) di dunia termasuk di
-                Indonesia
-                dan Bali, namun di lain pihak perguruan tinggi bidang TIK sampai dengan jenjang sarjana belum ada.
-            </p>
-            <p>
-                Maka pada tanggal 20 Mei 2001, berdirilah Yayasan Widya Dharma Shanti yang akan menjadi Badan
-                Penyelenggara
-                Perguruan Tinggi Swasta dan selanjutnya diajukanlah ijin pendirian Institut Teknologi dan Bisnis (ITB)
-                STIKOM Bali
-                kepada Direktorat Jenderal Pendidikan Tinggi Kementerian Pendidikan Nasional.
-            </p>
-            <p>
-                Dengan berbagai usaha dan lika liku pengurusan ijin serta doa, maka pada tanggal 10 Agustus 2002
-                keluarlah ijin
-                dimaksud dengan nomor 157/D/O/2002 dengan 2 jurusan / program studi yakni Sistem Komputer (jenjang S1)
-                dan Manajemen Informatika (jenjang D3) lalu pada tahun 2009 ada tambahan program studi baru yakni Sistem
-                Informasi (jenjang S1).
-            </p>
-            <p>
-                Saat ini, Institut Teknologi dan Bisnis (ITB) STIKOM Bali sudah menjadi perguruan tinggi bertaraf
-                internasional
-                yang sangat dipercaya oleh masyarakat, terbukti dengan jumlah mahasiswa yang sedang kuliah tidak kurang
-                dari
-                6.000 orang dan alumni yang mencapai hampir 4.000 orang. Selain itu berbagai kerjasama dalam dan luar
-                negeri
-                dengan perguruan tinggi telah dilakukan dan terdapat banyak pihak baik dari instansi pemerintah,
-                instansi/
-                perusahaan swasta, BUMN, BUMD, Perguruan Tinggi baik dalam maupun luar negeri.
-            </p>
-        </div>
+    <section class="cta">
+        <h2><i class="fa-solid fa-building-columns"></i> Tunggu Apalagi? Daftar Sekarang!</h2>
+        <p>Pendaftaran Mahasiswa Baru T.A. 2026/2027 dimulai tanggal 28 Oktober 2025. Kuliah di Kampus ICT Terbaik di
+            Bali Nusra yang semua Program Studinya sudah Terakreditasi B-BAN PT!</p>
+        <a href="" class="btn-maps">Daftar Sekarang</a>
+        <a href="" class="btn-maps">Info Pendaftaran</a>
+        <ul class="fakta-kampus">
+            <li><i class="fa-solid fa-users"></i> 10.000+ Alumni</li>
+            <li><i class="fa-solid fa-award"></i> Akreditasi Unggul</li>
+            <li><i class="fa-solid fa-globe"></i> Mitra Internasional</li>
+            <li><i class="fa-solid fa-lightbulb"></i> Inkubator Startup</li>
+        </ul>
     </section>
 
-    <section class="news-section">
-        <div class="news-container">
-
-            <div class="news-left">
-                <div class="video-box">
-                    <iframe width="100%" height="315" src="https://www.youtube.com/embed/VIDEO-ID" frameborder="0"
-                        allowfullscreen></iframe>
+    <section class="berita-event editorial-style">
+        <h2><i class="fa-solid fa-newspaper"></i> Berita & Event Terkini</h2>
+        <div class="editorial-grid">
+            <article class="editorial-main">
+                <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-09-at-09.16.36-1500x1000.jpeg"
+                    alt="Seminar AI">
+                <div class="overlay">
+                    <span class="date">8 Jan 2026</span>
+                    <h3>Jadi Barometer Transformasi Digital, ITB STIKOM Bali Terima Benchmarking IAHN Mpu Kuturan
+                        Terkait Tata Kelola Layanan Terpadu</h3>
+                    <p>Mahasiswa STIKOM Bali berpartisipasi dalam seminar AI bersama pakar industri.</p>
+                    <a href="news1.html" class="btn-detail">Selengkapnya</a>
                 </div>
-
-                <h3 class="news-title">News & Updates</h3>
-                <a class="news-readall" href="#">Read All News</a>
-
-                <div class="news-list">
-                    <article>
-                        <span class="date">8 JANUARY 2026</span>
-                        <h4>Jadi Barometer Transformasi Digital, ITB STIKOM Bali Terima Benchmarking IAHN Mpu Kuturan
-                        </h4>
-                    </article>
-
-                    <article>
-                        <span class="date">29 DECEMBER 2025</span>
-                        <h4>UKM HIMATOGRAPHY ITB STIKOM Bali Berpartisipasi dalam Lomba Fotografi Nasional</h4>
-                    </article>
-
-                    <article>
-                        <span class="date">20 DECEMBER 2025</span>
-                        <h4>Prestasi UKM ITB STIKOM Bali di PENS FOTOCOMPETITION 2025</h4>
-                    </article>
-                </div>
-
-                <div class="pagination">
-                    <a href="#" class="page prev">« Prev</a>
-                    <a href="#" class="page active">1</a>
-                    <a href="#" class="page">2</a>
-                    <a href="#" class="page">3</a>
-                    <a href="#" class="page next">Next »</a>
-                </div>
+            </article>
+            <div class="editorial-side">
+                <article class="editorial-item">
+                    <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2026/01/IMG_7061.jpg"
+                        alt="Startup Day">
+                    <div class="overlay">
+                        <span class="date">7 Jan 2026</span>
+                        <h3>Perayaan Natal 2025 Mahasiswa UKM PKM mengangkat tema Illuminate The Future</h3>
+                        <a href="news2.html" class="btn-detail">Selengkapnya</a>
+                    </div>
+                </article>
+                <article class="editorial-item">
+                    <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2025/12/Picture1-8.jpg"
+                        alt="Beasiswa">
+                    <div class="overlay">
+                        <span class="date">29 Dec 2025</span>
+                        <h3>UKM HIMATOGRAPHY ITB STIKOM Bali Berpartisipasi dalam Lomba Fotografi Jurnalistik PRESSLIST
+                            15</h3>
+                        <a href="news3.html" class="btn-detail">Selengkapnya</a>
+                    </div>
+                </article>
             </div>
-
-            <div class="news-right">
-                <h3><i class="fa-solid fa-link"></i> Quick Links</h3>
-                <ul>
-                    <li><a href="#">Penerimaan Mahasiswa Baru</a></li>
-                    <li><a href="#">E-Learning ITB STIKOM Bali</a></li>
-                    <li><a href="#">Sistem Informasi Online (SION)</a></li>
-                    <li><a href="#">Sistem Pendaftaran Yudisium</a></li>
-                    <li><a href="#">Sistem Informasi Dosen (SID)</a></li>
-                    <li><a href="#">E-Research ITB STIKOM Bali</a></li>
-                    <li><a href="#">Digital Library</a></li>
-                    <li><a href="#">Career Development Center</a></li>
-                    <li><a href="#">Galeri Investasi</a></li>
-                    <li><a href="#">Thai Cross Cultural Program</a></li>
-                </ul>
-            </div>
-
         </div>
     </section>
-
     <a href="https://wa.me/6281234567890" class="wa-float" target="_blank" aria-label="Chat WhatsApp">
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
     </a>
@@ -241,14 +303,13 @@
     <button id="scrollTopBtn" title="Kembali ke atas">↑</button>
 
     <footer class="footer">
+        <div class="footer-logo">
+            <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2020/07/ITB-RESMI-768x768.png"
+                alt="ITB STIKOM Bali">
+            <h3>Institut Teknologi dan Bisnis<br>STIKOM Bali</h3>
+        </div>
+
         <div class="footer-container">
-
-            <div class="footer-col logo">
-                <img src="https://www.stikom-bali.ac.id/id/wp-content/uploads/2020/07/ITB-RESMI-768x768.png"
-                    alt="ITB STIKOM Bali">
-                <h3>Institut Teknologi dan Bisnis<br>STIKOM Bali</h3>
-            </div>
-
             <div class="footer-col">
                 <h4>Alamat Kampus</h4>
                 <p>
@@ -290,11 +351,10 @@
                     <li><a href="#">Instagram ITB STIKOM Bali</a></li>
                 </ul>
             </div>
-
         </div>
 
         <div class="footer-bottom">
-            <p>Copyright © 2020, Pusat Komputer dan Jaringan ITB STIKOM Bali</p>
+            <p>Copyright © 2026</p>
         </div>
     </footer>
 

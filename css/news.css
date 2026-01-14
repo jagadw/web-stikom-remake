@@ -1,0 +1,52 @@
+.berita-detail {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  color: #333;
+}
+
+.berita-header h1 {
+  font-size: 28px;
+  color: #0d2b5a;
+  margin-bottom: 10px;
+}
+
+.berita-date {
+  font-size: 14px;
+  color: #36b44a;
+  font-weight: bold;
+}
+
+.berita-image {
+  margin: 30px 0;
+}
+
+.berita-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+.berita-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.berita-footer {
+  margin-top: 40px;
+  text-align: left;
+}
+
+.back-link {
+  font-size: 14px;
+  font-weight: bold;
+  color: #36b44a;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}

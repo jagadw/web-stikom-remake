@@ -1,0 +1,78 @@
+.visi-misi {
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+}
+
+.left {
+  flex: 2;
+}
+
+.left h2 {
+  font-size: 28px;
+  color: #0b2a5b;
+  margin-bottom: 20px;
+}
+
+.left h2 span {
+  font-weight: bold;
+}
+
+.left h3 {
+  font-size: 18px;
+  margin-top: 25px;
+  color: #000;
+}
+
+.left p {
+  line-height: 1.6;
+}
+
+.left ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.left ul li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.right {
+  flex: 1;
+  text-align: center;
+}
+
+.logo-box {
+  margin-bottom: 40px;
+}
+
+.logo-box h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.logo-box img {
+  max-width: 200px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .right {
+    margin-top: 40px;
+  }
+}
+
+.history {
+    text-align: justify;
+}

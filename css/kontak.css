@@ -1,0 +1,59 @@
+.kontak {
+  background: #f9f9f9;
+  padding: 60px 20px;
+}
+
+.kontak h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #0d2b5a;
+}
+
+.kontak-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.kontak-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.kontak-form label {
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.kontak-form input,
+.kontak-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.kontak-form button {
+  background: #0d2b5a;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.kontak-form button:hover {
+  background: #36b44a;
+}
+
+.kontak-info p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.kontak-map iframe {
+  border-radius: 6px;
+}

@@ -1,0 +1,54 @@
+.dual-degree {
+  background: #fff;
+  padding: 70px 20px;
+  color: #333;
+}
+
+.dual-degree h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 28px;
+  color: #0d2b5a;
+}
+
+.dual-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.dual-text h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #36b44a;
+}
+
+.dual-text p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.dual-text ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dual-text ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.dual-text ul li i {
+  color: #36b44a;
+  margin-right: 8px;
+}
+
+.dual-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
