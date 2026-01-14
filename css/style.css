@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: sans-serif
+    font-family: sans-serif;
 }
 
 body {
@@ -25,7 +25,7 @@ body {
 
 .top-icons span {
     margin-right: 10px;
-    cursor: pointer
+    cursor: pointer;
 }
 
 .btn-register {
@@ -52,16 +52,16 @@ body {
 }
 
 .logo {
-    height: 45px
+    height: 45px;
 }
 
 .nav-links {
     display: flex;
-    list-style: none
+    list-style: none;
 }
 
 .nav-links li {
-    margin: 0 12px
+    margin: 0 12px;
 }
 
 .nav-links li a {
@@ -72,18 +72,18 @@ body {
 
 .nav-links .active {
     border-bottom: 3px solid #27ae60;
-    padding-bottom: 3px
+    padding-bottom: 3px;
 }
 
 .search {
     font-size: 20px;
-    cursor: pointer
+    cursor: pointer;
 }
 
 .hamburger {
     display: none;
     font-size: 30px;
-    cursor: pointer
+    cursor: pointer;
 }
 
 .carousel {
@@ -121,16 +121,16 @@ body {
 }
 
 .prev {
-    left: 15px
+    left: 15px;
 }
 
 .next {
-    right: 15px
+    right: 15px;
 }
 
 @media(max-width:900px) {
     .hamburger {
-        display: block
+        display: block;
     }
 
     .nav-links {
@@ -154,11 +154,11 @@ body {
     }
 
     .nav-links.open {
-        display: flex
+        display: flex;
     }
 
     .search {
-        display: none
+        display: none;
     }
 
     .news-container {
@@ -336,7 +336,7 @@ body {
 }
 
 .news-left {
-    flex: 2
+    flex: 2;
 }
 
 .video-box iframe {
@@ -391,8 +391,7 @@ body {
     color: #333;
 }
 
-.page:hover,
-.page.active {
+.page:hover, .page.active {
     background: #27ae60;
     color: #fff;
     border-color: #27ae60;
@@ -413,7 +412,7 @@ body {
 
 .news-right ul {
     list-style: none;
-    padding: 0
+    padding: 0;
 }
 
 .news-right ul li {
@@ -524,4 +523,79 @@ body {
 #scrollTopBtn:hover {
     background: #2ecc71;
     color: #fff;
+}
+
+.visi-misi {
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+}
+
+.left {
+  flex: 2;
+}
+
+.left h2 {
+  font-size: 28px;
+  color: #0b2a5b;
+  margin-bottom: 20px;
+}
+
+.left h2 span {
+  font-weight: bold;
+}
+
+.left h3 {
+  font-size: 18px;
+  margin-top: 25px;
+  color: #000;
+}
+
+.left p {
+  line-height: 1.6;
+}
+
+.left ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.left ul li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.right {
+  flex: 1;
+  text-align: center;
+}
+
+.logo-box {
+  margin-bottom: 40px;
+}
+
+.logo-box h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.logo-box img {
+  max-width: 200px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .right {
+    margin-top: 40px;
+  }
 }
